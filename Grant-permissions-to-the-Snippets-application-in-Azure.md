@@ -9,6 +9,5 @@
    * Read and write directory data
    * Read all users' basic profiles
    * Read and write signed-in user's profile
-   * Read and write signed-in user's contacts
-   * Read and write all groups (preview)
+   * Read signed-in user's contacts
 5. Save the changes.
