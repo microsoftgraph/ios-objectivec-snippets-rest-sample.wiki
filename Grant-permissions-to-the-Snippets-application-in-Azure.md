@@ -7,7 +7,8 @@
    * Send mail as signed-in user
    * Read signed-in user's mail 
    * Read and write directory data
-   * Read all users' basic profiles
+   * Read all users' full profiles
    * Read and write signed-in user's profile
    * Read signed-in user's contacts
+   * Access directory as the signed-in user.
 5. Save the changes.
