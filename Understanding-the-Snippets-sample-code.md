@@ -2,7 +2,7 @@
 
 This sample demonstrates several concepts including:
 
-* Learn how to make REST calls that target data stored in Office 365 (including Exchange Online and SharePoint Online).
+* Learn how to make REST calls that target data stored in Office 365.
 * Understand how to use the Azure Active Directory Authentication Library (ADAL) for Objective-C.
 
 ### Connecting to Office 365
