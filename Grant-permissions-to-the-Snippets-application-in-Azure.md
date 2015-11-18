@@ -1,14 +1,14 @@
 1. In the Azure management portal, select the **Active Directory** tab and an Office 365 tenant.
 2. Select the **Applications** tab and click the application that you want to configure.
-3. In the **permissions to other applications** section, add the **Office 365 unified API (preview)** application.
-4. For the **Office 365 unified API (preview)** application add the following permissions:
-   * Read sign-in user's files
-   * Read and write sign-in user's calendars
-   * Send mail as signed-in user
-   * Read signed-in user's mail 
+3. In the **permissions to other applications** section, add the **Microsoft Graph API** application.
+4. For the **Microsoft Graph API** application add the following permissions:
+   * Sign in and read user profile
+   * Have full access to user files and files shared with user
+   * Have full access to user calendars
+   * Read and write access to user mail 
+   * Send mail as a user
+   * Read user mail
    * Read and write directory data
-   * Read all users' full profiles
-   * Read and write signed-in user's profile
-   * Read signed-in user's contacts
-   * Access directory as the signed-in user.
+   * Read all users' basic profiles
+   * Read and write all groups
 5. Save the changes.
