@@ -1,14 +1,22 @@
-1. In the Azure management portal, select the **Active Directory** tab and an Office 365 tenant.
-2. Select the **Applications** tab and click the application that you want to configure.
-3. In the **permissions to other applications** section, add the **Microsoft Graph API** application.
-4. For the **Microsoft Graph API** application add the following permissions:
+1. Sign in to the [Azure portal](https://portal.azure.com/).
+2. On the top bar, click on your account and under the **Directory** list, choose the Active Directory tenant where you wish to register your application.
+3. Click on **More Services** in the left hand nav, and choose **Azure Active Directory**.
+4. Click on **App registrations** and choose **Add**.
+5. Enter a friendly name for the application, select **Native** as the Application Type. For the **Redirect URI**, enter **https://localhost**. Click on **Create** to create the application.
+6. While still in the Azure portal, choose your application, click on **Settings** and choose **Properties**.
+7. Find the **Application ID** value and copy it to the clipboard. This is the client ID value we'll add to the project later.
+8. Configure **Permissions** for your application - in the **Settings** menu, choose the **Required permissions** section, click on **Add**, then **Select an API**, and type "Microsoft Graph" in the text box. Then, click on **Select Permissions** and select:
    * Sign in and read user profile
    * Have full access to user files and files shared with user
    * Have full access to user calendars
    * Read and write access to user mail 
-   * Send mail as a user
+   * Send mail as user
    * Read user mail
    * Read and write directory data
    * Read all users' basic profiles
    * Read and write all groups
-5. Save the changes.
+
+9. Click **Select**.
+
+
+
